@@ -1,0 +1,51 @@
+name: Algo deu errado
+description: O app travou, deu erro ou o audiolivro saiu estranho.
+labels: [problema]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Quanto mais detalhes, mais rápido dá para resolver.
+        **Não anexe o livro** (direitos autorais) nem senhas.
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do VoxLib
+      description: Aparece em Ajustes, no fim da página.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10", "Outro"]
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde aconteceu?
+      options: ["Instalação", "Primeira vez (download das vozes)", "Entrar ou criar conta", "Converter um livro", "Ouvir um audiolivro", "Site", "Outro"]
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu?
+      description: Se apareceu uma mensagem de erro, copie o texto. Uma captura de tela ajuda muito.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez antes?
+      placeholder: |
+        1. Cliquei em Novo audiolivro
+        2. Escolhi um PDF
+        3. ...
+  - type: input
+    id: livro
+    attributes:
+      label: Formato do livro (se for na conversão)
+      placeholder: "EPUB, PDF, DOCX ou TXT"

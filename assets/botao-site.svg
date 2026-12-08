@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64" role="img" aria-label="Abrir o site">
+  <rect x="1.5" y="1.5" width="237" height="61" rx="17" fill="#FDEFE6" stroke="#7617BB" stroke-width="3"/>
+  <g fill="none" stroke="#7617BB" stroke-width="2.4" stroke-linecap="round" transform="translate(28 20)">
+    <circle cx="12" cy="12" r="10.5"/><ellipse cx="12" cy="12" rx="4.5" ry="10.5"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/>
+  </g>
+  <text x="66" y="40" fill="#3E016A" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">Abrir o site</text>
+</svg>
