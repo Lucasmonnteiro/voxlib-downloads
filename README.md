@@ -135,7 +135,11 @@ Ainda não. O PDF precisa ter texto que dê para selecionar.
 
 <details><summary><b>Como atualizar?</b></summary>
 
-Baixe a versão mais nova na [página de downloads](https://github.com/Lucasmonnteiro/voxlib-downloads/releases/latest)
+A partir da versão 0.2.2, o VoxLib avisa na barra lateral quando sai uma versão nova: clique em
+**Baixar** e depois em **Reiniciar e atualizar**. Se uma conversão estiver em andamento, ela continua
+de onde parou.
+
+Numa versão mais antiga, baixe a mais nova na [página de downloads](https://github.com/Lucasmonnteiro/voxlib-downloads/releases/latest)
 e instale por cima. Seus audiolivros, sua conta e as vozes continuam lá.
 </details>
 
