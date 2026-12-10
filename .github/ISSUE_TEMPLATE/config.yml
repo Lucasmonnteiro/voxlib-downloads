@@ -3,3 +3,6 @@ contact_links:
   - name: Abrir o site do VoxLib
     url: https://voxlibarql4mbck7dn7p5k.z15.web.core.windows.net
     about: Sua biblioteca e o player, no navegador.
+  - name: Avisar de uma falha de segurança (em particular)
+    url: https://github.com/Lucasmonnteiro/voxlib-downloads/security/advisories/new
+    about: Só a equipe do VoxLib vê. Não descreva falhas de segurança numa Issue pública.

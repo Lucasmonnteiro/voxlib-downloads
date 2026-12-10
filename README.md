@@ -161,6 +161,9 @@ Encontrou um problema ou tem uma ideia? Abra um chamado na aba
 **[Issues](https://github.com/Lucasmonnteiro/voxlib-downloads/issues/new/choose)**. Tem um
 formulário curto para cada caso.
 
+Achou uma falha de segurança? Não abra uma Issue: veja como avisar em particular em
+**[SECURITY.md](SECURITY.md)**.
+
 Todas as versões, com o que mudou em cada uma, ficam em
 **[Releases](https://github.com/Lucasmonnteiro/voxlib-downloads/releases)**.
 
